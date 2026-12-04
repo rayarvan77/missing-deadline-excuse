@@ -7,8 +7,8 @@ Deterministic, Python standard library only, no network access.
 """
 
 LINE = (
-    "I was on schedule until my linter picked a fight with my formatter, "
-    "and I have spent three days mediating a war between two programs "
+    "I missed the deadline because my linter declared war on my formatter, "
+    "and I spent three days negotiating peace between two programs "
     "I wrote myself."
 )
 
